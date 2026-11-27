@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memory Game</title>
+    <link rel="stylesheet" href="memory.css">
+</head>
+<body>
+
+    <div class="control-buttons">
+        <span>Start Game</span>
+    </div>
+
+    <div class="info-container">
+        <div class="name">
+            Welcome: <span></span>
+        </div>
+        <div class="tries">
+            Wrong Tries: <span>0</span>
+        </div>
+    </div>
+
+    <div class="memory-game-blocks">
+        <div class="game-block" data-technology="sun">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="/images/files/01-sun.svg" alt="">
+            </div>
+        </div>
+        <div class="game-block" data-technology="sun">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="/images/files/01-sun.svg" alt="">
+            </div>
+        </div>
+        <div class="game-block" data-technology="moon">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="/images/files/02-moon.svg" alt="">
+            </div>
+        </div>
+        <div class="game-block" data-technology="moon">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="/images/files/02-moon.svg" alt="">
+            </div>
+        </div>
+        <div class="game-block" data-technology="star">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="/images/files/03-star.svg" alt="">
+            </div>
+        </div>
+        <div class="game-block" data-technology="star">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="/images/files/03-star.svg" alt="">
+            </div>
+        </div>
+        <div class="game-block" data-technology="heart">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="/images/files/04-heart.svg" alt="">
+            </div>
+        </div>
+        <div class="game-block" data-technology="heart">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="/images/files/04-heart.svg" alt="">
+            </div>
+        </div>
+        <div class="game-block" data-technology="fish">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="/images/files/05-fish.svg" alt="">
+            </div>
+        </div>
+        <div class="game-block" data-technology="fish">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="/images/files/05-fish.svg" alt="">
+            </div>
+        </div>
+        <div class="game-block" data-technology="flower">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="/images/files/06-flower.svg" alt="">
+            </div>
+        </div>
+        <div class="game-block" data-technology="flower">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="/images/files/06-flower.svg" alt="">
+            </div>
+        </div>
+        <div class="game-block" data-technology="cat">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="/images/files/07-cat.svg" alt="">
+            </div>
+        </div>
+        <div class="game-block" data-technology="cat">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="/images/files/07-cat.svg" alt="">
+            </div>
+        </div>
+        <div class="game-block" data-technology="tree">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="/images/files/08-tree.svg" alt="">
+            </div>
+        </div>
+        <div class="game-block" data-technology="tree">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="/images/files/08-tree.svg" alt="">
+            </div>
+        </div>
+        <div class="game-block" data-technology="house">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="/images/files/09-house.svg" alt="">
+            </div>
+        </div>
+        <div class="game-block" data-technology="house">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="/images/files/09-house.svg" alt="">
+            </div>
+        </div>
+        <div class="game-block" data-technology="apple">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="/images/files/10-apple.svg" alt="">
+            </div>
+        </div>
+        <div class="game-block" data-technology="apple">
+            <div class="face front"></div>
+            <div class="face back">
+                <img src="/images/files/10-apple.svg" alt="">
+            </div>
+        </div>
+    </div>
+
+    <audio id="correct" src="Audio/mixkit-correct-answer-reward-952.wav" preload="auto"></audio>
+    <audio id="failure" src="Audio/mixkit-cartoon-failure-piano-473.wav" preload="auto"></audio>
+
+    <script src="memory.js"></script>
+</body>
+</html>
